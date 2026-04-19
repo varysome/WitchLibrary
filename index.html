@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Witch's Library of Correspondences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-stone"></div>
+    <div class="bg-scrolls"></div>
+    <div class="bg-fireplace"></div>
+    <div class="bg-cat"></div>
+  </div>
+  <div class="bg-texture" aria-hidden="true"></div>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-inner">
+        <p class="tagline">Wicca · Pagan paths · Folk craft</p>
+        <h1>The Witch's Library of Correspondences</h1>
+        <p class="intro">
+          Search for a plant, stone, element, deity, or quality. The library gathers colors, elements,
+          polarities, beasts, foods, and kindred tools that travelers often weave together in ritual.
+        </p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="search-panel" aria-label="Search correspondences">
+        <label class="search-label" for="q">Look within the leaves</label>
+        <div class="search-row">
+          <input
+            type="search"
+            id="q"
+            name="q"
+            autocomplete="off"
+            placeholder="e.g. lavender, amethyst, Brigid, fire…"
+          />
+          <button type="button" id="searchBtn" class="btn-primary">Seek</button>
+        </div>
+        <p class="hint">Try partial names; the nearest correspondence appears below.</p>
+      </section>
+
+      <section id="results" class="results" aria-live="polite" aria-atomic="false"></section>
+
+      <section class="browse" aria-label="Quick browse">
+        <h2>Scroll the Shelves</h2>
+        <div id="chips" class="chips"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        For study and inspiration. Traditions differ; verify with your own practice, elders, and sources you trust.
+      </p>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
